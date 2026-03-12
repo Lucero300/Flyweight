@@ -1,0 +1,5 @@
+com\mycompany\flyweight\VehicleFlyweightImpl.class
+com\mycompany\flyweight\Main.class
+com\mycompany\flyweight\VehicleFlyweight.class
+com\mycompany\flyweight\VehicleContext.class
+com\mycompany\flyweight\VehicleFlyweightFactory.class
